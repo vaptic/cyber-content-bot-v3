@@ -1,0 +1,11 @@
+{
+  "series_title": "ANATOMY OF A PHISHING ATTACK",
+  "platform": "linkedin",
+  "model": "gemini-3-pro-image-preview",
+  "output_dir": "output/images/ANATOMY_OF_A_PHISHING_ATTACK_20261209_215616",
+  "started_at": "2026-12-09T21:56:16.981512",
+  "results": [],
+  "finished_at": "2026-12-09T21:56:16.981519",
+  "success": 0,
+  "failed": 0
+}
